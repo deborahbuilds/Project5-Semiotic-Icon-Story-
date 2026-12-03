@@ -40,6 +40,7 @@
       AFRAME.registerComponent('story-marker', {
         init: function () {
           const popEls = Array.from(this.el.querySelectorAll('[data-pop]'));
+          const start = new Map();
           let lostAt = 0;
           let shown = false;
           this.el.addEventListener('markerFound', () => {
